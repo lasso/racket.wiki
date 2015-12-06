@@ -24,7 +24,7 @@ run Racket::Application.default
 ```bash
 mkdir controllers
 ```
-6.\Create a new text file and name it as `controllers/main.rb`. Copy the text below into the file and save it.
+6\. Create a new text file and name it as `controllers/main.rb`. Copy the text below into the file and save it.
 ```ruby
 class MainController < Racket::Controller
   def index
