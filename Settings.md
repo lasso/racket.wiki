@@ -24,7 +24,12 @@ This is the current list of settings that Racket understands.
 | Name | Description | Default value | Applicable in controller context |
 |------|-------------|---------------|----------------------------------|
 | controller_dir | Root directory for controller files | `root_dir/controllers` | no |
+| default_action | Default action to call if no action was specified | `:index` | yes | 
 | default_content_type | Default content type | `text/html` | no |
-| default_controller_helpers | What controller helpers to load by default | `[:routing, :view]` | no |
+| default_controller_helpers | Controller helpers to load by default | `[:routing, :view]` | no |
+| middleware | List of Rack middlewares. | Depends on runtime mode, but unless you override this setting you get at least [`Rack::ContentLength`](http://rack.rubyforge.org/doc/Rack/ContentLength.html) and [`Rack::ContentType`](http://rack.rubyforge.org/doc/Rack/ContentType.html). | no |
 | mode | Runtime mode, either `:dev` or `:live` | `:live` | no |
-| warmup_urls | A list of URLs to visit on application start| `[]` | no |
+| plugins | List of Racket lugins to load | `[]` | no |
+| public_dir | Root directory for static files | `root_dir/public` | no | 
+| session_handler | Racket session handler | An instance of [Rack::Session::Cookie](http://rack.rubyforge.org/doc/Rack/Session/Cookie.html) | no |
+| warmup_urls | List of URLs to visit on application start| `[]` | no |
