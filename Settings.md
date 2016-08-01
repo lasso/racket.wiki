@@ -20,3 +20,11 @@ All global settings are inherited by the controllers, so if you want to have a s
 ## Available settings
 
 This is the current list of settings that Racket understands.
+
+| Name | Description | Default value | Applicable in controller context |
+|------|-------------|---------------|----------------------------------|
+| controller_dir | Root directory for controller files | `root_dir/controllers` | no |
+| default_content_type | Default content type | `text/html` | no |
+| default_controller_helpers | What controller helpers to load by default | `[:routing, :view]` | no |
+| mode | Runtime mode, either `:dev` or `:live` | `:live` | no |
+| warmup_urls | A list of URLs to visit on application start| `[]` | no |
