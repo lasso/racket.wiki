@@ -15,6 +15,8 @@ class MyController
   setting :setting_2, 'value_2'
 end
 ```
+:exclamation: Use symbols for setting **keys**, setting **values** may be any ruby object.
+
 All global settings are inherited by the controllers, so if you want to have a set of default settings but want to have other settings on a specific controller you can combine the methods above.
 
 ## Available settings
