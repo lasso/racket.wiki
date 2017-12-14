@@ -21,7 +21,7 @@ All global settings are inherited by the controllers, so if you want to have a s
 
 ## Available settings
 
-This is the current list of settings that Racket understands.
+This is the current list of built-in settings that Racket understands. You are not limited to these, you can add custom settings you like (both globally and on a per-controller-basis) by just using a settings name that does not appear in the list below.
 
 | Name | Description | Default value | Applicable in controller context |
 |------|-------------|---------------|----------------------------------|
@@ -34,11 +34,11 @@ This is the current list of settings that Racket understands.
 | helper_dir | Root directory for helpers | `root_dir/helpers` | no |
 | layout_dir | Root directory for layouts | `root_dir/layouts` | no |
 | logger | Application logger | `Logger.new($stdout)` | no |
-| middleware | List of Rack middlewares. | Depends on runtime mode, but unless you override this setting you get at least [`Rack::ContentLength`](http://rack.rubyforge.org/doc/Rack/ContentLength.html) and [`Rack::ContentType`](http://rack.rubyforge.org/doc/Rack/ContentType.html). | no |
+| middleware | Array of Rack middlewares. | Depends on runtime mode, but unless you override this setting you get at least [`Rack::ContentLength`](http://www.rubydoc.info/gems/rack/1.6.8/Rack/ContentLength) and [`Rack::ContentType`](http://www.rubydoc.info/gems/rack/1.6.8/Rack/ContentType). | no |
 | mode | Runtime mode, either `:dev` or `:live` | `:live` | no |
-| plugins | List of Racket lugins to load | `[]` | no |
+| plugins | Array of Racket lugins to load | `[]` | no |
 | public_dir | Root directory for static files | `root_dir/public` | no |
 | root_dir | Root directory | `Dir.pwd` | no |
-| session_handler | Racket session handler | An instance of [`Rack::Session::Cookie`](http://rack.rubyforge.org/doc/Rack/Session/Cookie.html) | no |
+| session_handler | Racket session handler | An instance of [`Rack::Session::Cookie`](http://www.rubydoc.info/gems/rack/1.6.8/Rack/Session/Cookie) | no |
 | view_dir | Root directory for views | `root_dir/views` | yes |
-| warmup_urls | List of URLs to visit on application start| `[]` | no |
+| warmup_urls | Array of URLs to visit on application start| `[]` | no |
